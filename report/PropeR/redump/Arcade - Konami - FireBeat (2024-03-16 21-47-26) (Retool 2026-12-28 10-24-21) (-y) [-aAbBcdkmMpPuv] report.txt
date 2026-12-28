@@ -13,15 +13,17 @@ Search for these section names to jump to that part of the file.
 TITLES WITH CLONES
 ==================
 
-+ Ben 10 (USA) (USE2)
-  - Ben 10 (USA) (USE1)
-+ IWL - Interstellar Wrestling League (USA) (USE2)
-  - IWL - Interstellar Wrestling League (USA) (USE1)
++ Pop'n Music 8 (Japan) (Disc 1) (JAB)
+  - Pop'n Music 8 (Japan) (Disc 1)
 
 TITLES WITHOUT CLONES
 =====================
 
-+ Marvel Heroes (USA) (USE2)
-+ Spider-Man (USA)
-+ X-Men (USA) (USE)
-+ X-Men (USA) (USE2)
++ Pop'n Music 4 (Japan) (Software Disk 1)
++ Pop'n Music 4 (Japan) (Software Disk 2)
++ Pop'n Music 5 (Japan) (Disc 1)
++ Pop'n Music 5 (Japan) (Disc 2)
++ Pop'n Music 6 (Japan) (Disc 1) (JAC)
++ Pop'n Music 6 (Japan) (Disc 2)
++ Pop'n Music 7 (Japan) (Disc 1) (JAB)
++ Pop'n Music 7 (Japan) (Disc 2)
